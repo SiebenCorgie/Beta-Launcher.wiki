@@ -1,5 +1,5 @@
 # Welcome to the Beta-Launcher wiki!
-### If you are unsure how to do a certain task with the Bet-Launcher, look here for some help!
+### If you are unsure how to do a certain task with the Beta-Launcher, look here for some help!
 
 ### Content:
 
