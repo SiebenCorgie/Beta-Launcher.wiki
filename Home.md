@@ -3,6 +3,6 @@
 
 ### Content:
 
-* Installing the engine
+* [Installing a new engine](https://github.com/SiebenCorgie/Beta-Launcher/wiki/Installing-a-new-engine-version)
 * open a project
 * use the preferences
