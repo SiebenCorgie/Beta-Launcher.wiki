@@ -2,7 +2,7 @@
 
 1. click on the "start installing" section in the library tab.
 
-2. make sure your GitHub account is linked to the unreal-engine repository if not, [follow this tutorial (https://www.unrealengine.com/ue4-on-github).
+2. make sure your GitHub account is linked to the unreal-engine repository if not, follow this tutorial (https://www.unrealengine.com/ue4-on-github).
 
 3. review the engine location and click on next.
 
