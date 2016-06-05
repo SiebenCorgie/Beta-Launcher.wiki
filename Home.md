@@ -4,5 +4,5 @@
 ### Content:
 
 * [Installing a new engine](https://github.com/SiebenCorgie/Beta-Launcher/wiki/Installing-a-new-engine-version)
-* open a project
+* [open a project](https://github.com/SiebenCorgie/Beta-Launcher/wiki/Open-a-project)
 * use the preferences
